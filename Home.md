@@ -8,6 +8,15 @@
 ### For developers
 * Contribution guide
 * How to set-up and run locally
-<h4>Design documents</h4>
+
+### Design documents
 * Database design
 * Frontend design
+
+### Diagrams
+* Translation collection schema
+* User credentials collection schema
+* Application Architecture
+
+### Presentations
+* n/a 
