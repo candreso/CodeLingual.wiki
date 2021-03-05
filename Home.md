@@ -1,22 +1,21 @@
 # Welcome to the CodeLingual wiki!
 
-## Pages:
 ### Primary Project Documents
-* Project proposal
+* Project Proposal
 * UI/Feature Specification
 
-### For developers
-* Contribution guide
+### For Developers
+* Contribution Guide
 * How to set-up and run locally
 
 ### Design documents
-* Database design
-* Frontend design
+* Database Design
+* Front-end Design
+* API Routing
 
 ### Diagrams
-* Translation collection schema
-* User credentials collection schema
-* Application Architecture
+* MongoDB Collection Schemas
+* UML Diagrams
 
 ### Presentations
 * n/a 
