@@ -44,6 +44,17 @@
     </ol>
 </ol>
 
+### The **secondary users** of this application are **application administrators**.
+<ol>
+    <li>Application administrators should be able to <b>log-in</b> to access the <b>admin view(s)/page(s)</b>.</li>
+    <li>Application admins should be able to <b>view all submitted translations that are up for review</b> from within the application.</li>
+    <ol type="a">
+        <li>They should also be able to <b>verify or reject</b> submissions from within the application, ideally on that same page.</li>
+        <li>Regular users <i>should not</i> be able to view submitted translations that are up for review.</li>
+    </ol>
+    <li>Otherwise, these users should be able to access/view everything that the primary users can.</li>
+</ol>
+
 
 
 
