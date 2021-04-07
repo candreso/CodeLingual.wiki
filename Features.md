@@ -55,6 +55,11 @@
     <li>Otherwise, these users should be able to access/view everything that the primary users can.</li>
 </ol>
 
+### All users should be able to access a **contact info/project info** webpage.
+<ol>
+    <li>This webpage should provide information about the project (such as the repository link), and contact info or an input field for users to submit additional feedback. </li>
+</ol>
+
 
 
 
