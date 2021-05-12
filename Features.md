@@ -10,13 +10,12 @@
         <ol type="i">
             <li>
                 We will only focus on providing support for <b>standard functions</b>
-                <i>and perhaps keywords</i> for the duration of this (Spring 2021) semester. 
-                <i>This may change in the future, though.</i>
+                <i>and perhaps keywords</i> for the initial releases of this project. 
             </li>
             <li>
-                We will only focus on providing support for Java, Python, and C for the
-                duration of this (Spring 2021) semester. <i>Support for additional languages
-                (such as JavaScript) will be augmented at a later date.</i>
+                We will only focus on providing support for Java, Python, JavaScript, and C for the
+                initial releases of this project. <i>Support for additional languages
+                will be augmented at a later date.</i>
             </li>
         </ol>
         <li>For more information on this feature, see <a href="Home.md">Project Proposal</a>.</li>
