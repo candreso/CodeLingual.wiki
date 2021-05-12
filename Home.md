@@ -2,11 +2,11 @@
 
 ### Primary Project Documents
 * Project Proposal
-* UI/Feature Specification
+* [UI/Feature Specification](https://github.com/candreso/CodeLingual/wiki/Features)
 
 ### For Developers
 * Contribution Guide
-* How to set-up and run locally
+* [How to Build and Run Project Locally](https://github.com/candreso/CodeLingual/wiki/Local-Development-Guide)
 
 ### Design documents
 * Database Design
